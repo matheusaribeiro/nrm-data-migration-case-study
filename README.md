@@ -62,4 +62,3 @@ Jira (Scrum, backlog, sprints, links) · Confluence · PostgreSQL / DBeaver · G
 
 ## Author
 **Matheus Andrade Ribeiro**, PMP · MBA (Duke University) · Business Analysis (Fanshawe College)
-LinkedIn: *add your profile link here*
